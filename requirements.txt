@@ -1,0 +1,55 @@
+# Google Workspace Integration & AI Orchestration Hub
+# Merged from google-tools-integration and GoogleMerge projects
+
+# Core Google APIs (required for all integrations)
+google-auth==2.23.4
+google-auth-oauthlib==1.1.0
+google-auth-httplib2==0.1.1
+google-api-python-client==2.108.0
+
+# Additional Google Cloud APIs
+google-cloud-storage==2.10.0
+google-cloud-docs==0.4.0
+
+# Extended Google API Wrappers (optional, for advanced features)
+gmail-api-wrapper==1.0.8
+PyDrive2==1.17.0
+gspread==5.12.0
+gspread-dataframe==3.3.1
+
+# Data Processing
+pandas==2.1.3
+numpy==1.25.2
+openpyxl==3.1.2
+
+# AI/ML Integration
+openai==1.3.5
+anthropic==0.7.7
+google-generativeai==0.3.1
+
+# Workflow Management
+schedule==1.2.0
+python-crontab==3.0.0
+celery==5.3.4
+
+# Utilities
+python-dotenv==1.0.0
+pyyaml==6.0.1
+requests==2.31.0
+beautifulsoup4==4.12.2
+markdown==3.5.1
+
+# Logging and Monitoring
+loguru==0.7.2
+rich==13.7.0
+tqdm==4.66.1
+
+# Development Tools
+pytest==7.4.3
+black==23.11.0
+flake8==6.1.0
+mypy==1.7.1
+
+# Security
+cryptography==41.0.8
+keyring==24.3.0
